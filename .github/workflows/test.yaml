@@ -10,3 +10,4 @@ jobs:
           echo "Hello from Google Cloud!"
           printenv
           curl -H "Metadata-Flavor: Google" http://169.254.169.254/computeMetadata/v1/instance/service-accounts/
+          docker run --rm alpine echo hello from alpine
