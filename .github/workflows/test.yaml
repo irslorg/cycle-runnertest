@@ -4,7 +4,7 @@ on:
 
 jobs:
   test:
-    runs-on: gcp-ubuntu-latest-20261204145335611100000002
+    runs-on: gcp-ubuntu-latest
     steps:
       - run: |
           echo "Hello from Google Cloud!"
